@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trym er kul</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: radial-gradient(circle at 20% 20%, #2b0a3d, #090912 60%);
+      font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+      overflow: hidden;
+    }
+    .glitter {
+      font-size: clamp(3rem, 12vw, 9rem);
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #ff4fd8, #7cf8ff, #fff27c, #a8ff6a, #ff4fd8);
+      background-size: 300% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: shimmer 2.2s linear infinite, pop 1.8s ease-in-out infinite;
+      text-shadow: 0 0 18px rgba(255,255,255,.25);
+      filter: drop-shadow(0 0 16px rgba(255,79,216,.35));
+      user-select: none;
+      text-align: center;
+      padding: 1rem;
+    }
+    @keyframes shimmer {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 300% 50%; }
+    }
+    @keyframes pop {
+      0%,100% { transform: scale(1) rotate(-1deg); }
+      50% { transform: scale(1.05) rotate(1deg); }
+    }
+  </style>
+</head>
+<body>
+  <div class="glitter">Trym er kul</div>
+</body>
+</html>
